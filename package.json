@@ -1,0 +1,15 @@
+{
+  "name": "sipstreak",
+  "version": "2.0.0",
+  "description": "SipStreak - smart water reminder for students",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.1.0"
+  },
+  "engines": { "node": ">=18" }
+}
